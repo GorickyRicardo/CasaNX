@@ -1,0 +1,1 @@
+app/components/CasaNX.tsx
